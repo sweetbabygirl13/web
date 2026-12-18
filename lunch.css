@@ -2,6 +2,8 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 10px;
+    margin: 0;
+    padding: 0;
 }
 
 .dish {
@@ -35,7 +37,7 @@
 }
 
 .dish .name {
-    font-size: 20px;
+    font-size: 22px;
     margin: 0;
 }
 
@@ -66,4 +68,189 @@
     .dishes {
         grid-template-columns: 1fr;
     }
+}
+
+
+/* Форма заказа */
+.order-section {
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px 35px;
+}
+
+.order-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.order-form {
+    display: flex;
+    gap: 80px;
+}
+
+.order-block {
+    flex: 1;
+    min-width: 0;
+}
+
+.order-block h3 {
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.order-block label {
+    display: block;
+    font-size: 16px;
+    margin: 12px 0 6px;
+}
+
+.order-block select,
+.order-block input[type="text"],
+.order-block input[type="email"],
+.order-block input[type="tel"],
+.order-block input[type="time"],
+.order-block textarea {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    padding: 5px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+}
+
+.order-block textarea {
+    height: 100px;
+}
+
+.order-block .checkbox-row {
+    display: flex;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.order-block .checkbox-row label {
+    display: inline;
+    margin: 0 0 0 5px;
+}
+
+.radio-group div {
+    display: flex;
+    align-items: center;
+    margin: 5px 0;
+}
+
+.radio-group label {
+    margin: 0 0 0 5px;
+}
+
+.order-block .delivery-title {
+    font-size: 16px;
+    margin: 12px 0 6px;
+}
+
+.order-block .form-note {
+    font-size: 13px;
+    font-style: italic;
+    margin: 5px 0 12px;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 5px;
+    margin-top: 20px;
+}
+
+.form-buttons button {
+    width: 120px;
+    padding: 6px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .order-form {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .order-block {
+        width: 100%;
+    }
+
+    .order-block select,
+    .order-block input[type="text"],
+    .order-block input[type="email"],
+    .order-block input[type="tel"],
+    .order-block input[type="time"],
+    .order-block textarea {
+        max-width: 100%;
+    }
+}
+
+/* Выбранные блюда в заказе */
+.dish.selected {
+    border: 2px solid tomato;
+}
+
+.order-items .order-item {
+    margin-bottom: 22px;
+}
+
+.order-items h4,
+.order-total h4 {
+    font-size: 22px;
+    margin: 0 0 2px;
+}
+
+.order-items p {
+    font-size: 22px;
+    margin: 0;
+}
+
+.order-items .empty-order {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.order-total {
+    margin: 15px 0 25px;
+}
+
+.order-total p {
+    font-size: 28px;
+    margin: 0;
+}
+
+/* Фильтры блюд */
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px 0 25px;
+}
+
+.filters button {
+    background-color: white;
+    color: #008037;
+    border: none;
+    border-radius: 12px;
+    padding: 8px 10px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.filters button:hover {
+    background-color: #e8f5ed;
+}
+
+.filters button.active {
+    background-color: #d3efdd;
+}
+
+.dish[hidden] {
+    display: none;
 }
