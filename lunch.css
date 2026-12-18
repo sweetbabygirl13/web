@@ -1,0 +1,69 @@
+.dishes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.dish {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 30px 40px;
+    border: 2px solid transparent;
+    border-radius: 35px;
+    cursor: pointer;
+    filter: drop-shadow(17px 19px 24px rgba(0, 0, 0, 0.13));
+}
+
+.dish:hover {
+    border: 2px solid tomato;
+}
+
+.dish:hover button {
+    background-color: #d6d6d6;
+}
+
+.dish img {
+    width: 100%;
+    height: auto;
+    border-radius: 35px;
+}
+
+.dish .price {
+    font-size: 22px;
+    margin: 12px 0 0;
+}
+
+.dish .name {
+    font-size: 20px;
+    margin: 0;
+}
+
+.dish .weight {
+    color: gray;
+    margin-top: auto;
+    margin-bottom: 0;
+}
+
+.dish button {
+    background-color: #f1eee9;
+    margin-top: 10px;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+}
+
+@media (max-width: 800px) {
+    .dishes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .dishes {
+        grid-template-columns: 1fr;
+    }
+}
