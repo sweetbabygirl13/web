@@ -1,0 +1,218 @@
+/* Состав выбранного заказа */
+.composition-section {
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto 45px;
+    padding: 0 20px;
+}
+
+.composition-section h2 {
+    margin-bottom: 25px;
+}
+
+.composition-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.composition-card {
+    cursor: default;
+}
+
+.composition-card img {
+    width: 100%;
+    height: auto;
+}
+
+.composition-card button {
+    background-color: #f1eee9;
+    margin-top: 10px;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+}
+
+.composition-card button:hover {
+    background-color: #d6d6d6;
+}
+
+.empty-composition {
+    grid-column: 1 / -1;
+    font-size: 20px;
+}
+
+.empty-composition a {
+    color: tomato;
+}
+
+/* Форма оформления заказа */
+.order-section {
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px 35px;
+}
+
+.order-section h2 {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.order-form {
+    display: flex;
+    gap: 100px;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.order-block {
+    flex: 1;
+    min-width: 0;
+}
+
+.order-block h3 {
+    font-size: 18px;
+    font-weight: 400;
+    margin: 0 0 25px;
+}
+
+.summary-item {
+    margin-bottom: 18px;
+}
+
+.summary-item h4,
+.summary-total h4 {
+    margin: 0 0 2px;
+    font-size: 16px;
+}
+
+.summary-item p {
+    margin: 0;
+    font-size: 16px;
+}
+
+.summary-total {
+    margin: 18px 0 30px;
+}
+
+.summary-total p {
+    margin: 0;
+    font-size: 20px;
+}
+
+.summary-total[hidden] {
+    display: none;
+}
+
+.order-block label {
+    display: block;
+    font-size: 16px;
+    margin: 12px 0 6px;
+}
+
+.order-block select,
+.order-block input[type="text"],
+.order-block input[type="email"],
+.order-block input[type="tel"],
+.order-block input[type="time"],
+.order-block textarea {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    padding: 5px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+}
+
+.order-block textarea {
+    height: 100px;
+}
+
+.order-block .checkbox-row {
+    display: flex;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.order-block .checkbox-row label {
+    display: inline;
+    margin: 0 0 0 5px;
+}
+
+.radio-group div {
+    display: flex;
+    align-items: center;
+    margin: 5px 0;
+}
+
+.radio-group label {
+    margin: 0 0 0 5px;
+}
+
+.order-block .delivery-title {
+    font-size: 16px;
+    margin: 12px 0 6px;
+}
+
+.order-block .form-note {
+    font-size: 13px;
+    font-style: italic;
+    margin: 5px 0 12px;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 5px;
+    margin-top: 20px;
+}
+
+.form-buttons button {
+    width: 120px;
+    padding: 6px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.form-buttons button:disabled {
+    cursor: wait;
+    opacity: 0.6;
+}
+
+@media (max-width: 800px) {
+    .composition-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .order-form {
+        gap: 45px;
+    }
+}
+
+@media (max-width: 600px) {
+    .composition-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .order-form {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .order-block {
+        width: 100%;
+    }
+
+    .order-block select,
+    .order-block input[type="text"],
+    .order-block input[type="email"],
+    .order-block input[type="tel"],
+    .order-block input[type="time"],
+    .order-block textarea {
+        max-width: 100%;
+    }
+}

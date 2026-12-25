@@ -1,0 +1,103 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #202020;
+    background-color: #ffffff;
+}
+
+.accent-text {
+    color: #e76f51;
+    letter-spacing: 1px;
+}
+
+.btn-tomato {
+    background-color: #f1eee9;
+    border-color: #f1eee9;
+    color: #202020;
+}
+
+.btn-tomato:hover {
+    background-color: #dedbd6;
+    border-color: #dedbd6;
+    color: #202020;
+}
+
+.hero-section {
+    background-color: #ffffff;
+}
+
+.hero-image {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 22px;
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.12);
+}
+
+.benefits-section {
+    background-color: #ffffff;
+}
+
+.benefit-card {
+    border-radius: 16px;
+}
+
+.benefit-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background-color: #f1eee9;
+    font-size: 25px;
+}
+
+.cta-section {
+    background-color: #eeeeee;
+    color: #202020;
+}
+
+.cta-section .btn-light {
+    background-color: #f1eee9;
+    border-color: #f1eee9;
+    color: #202020;
+}
+
+.cta-section .btn-light:hover {
+    background-color: #dedbd6;
+    border-color: #dedbd6;
+    color: #202020;
+}
+
+.contacts-section {
+    background-color: white;
+}
+
+.contact-item a {
+    color: #e76f51;
+    text-decoration: none;
+}
+
+.contact-item a:hover {
+    text-decoration: underline;
+}
+
+.site-footer {
+    background-color: #111;
+    color: white;
+}
+
+.site-footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 767.98px) {
+    .hero-image {
+        height: 280px;
+    }
+}

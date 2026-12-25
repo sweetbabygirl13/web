@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Construct — бизнес-ланчи с доставкой</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+          crossorigin="anonymous">
+    <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+    <header class="border-bottom bg-white sticky-top">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand fw-bold fs-3" href="landing.html">Food Construct</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#landingNavigation" aria-controls="landingNavigation"
+                        aria-expanded="false" aria-label="Открыть меню">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="landingNavigation">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html#about">О нас</a></li>
+                        <li class="nav-item"><a class="nav-link" href="lunch.html">Собрать ланч</a></li>
+                        <li class="nav-item"><a class="nav-link" href="order.html">Оформить заказ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="orders.html">Заказы</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacts">Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Главный блок landing page -->
+        <section class="hero-section py-5 py-lg-5">
+            <div class="container">
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-12 col-lg-6">
+                        <p class="text-uppercase fw-bold small accent-text mb-3">Вкусный обед без хлопот</p>
+                        <h1 class="display-4 fw-bold mb-4">Бизнес-ланчи с доставкой по Москве</h1>
+                        <p class="lead text-secondary mb-4">
+                            Соберите обед из любимых блюд — мы приготовим его и привезём
+                            к удобному времени в офис или домой.
+                        </p>
+                        <a class="btn btn-tomato btn-lg" href="lunch.html">Собрать свой ланч</a>
+                        <p class="small text-secondary mt-3 mb-0">Доставляем ежедневно с 7:00 до 23:00</p>
+                    </div>
+                    <div class="col-12 col-lg-6">
+                        <img class="img-fluid hero-image" src="lunch.png"
+                             alt="Разнообразные блюда для бизнес-ланча">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Преимущества компании -->
+        <section class="benefits-section py-5">
+            <div class="container">
+                <div class="text-center mb-4 mb-lg-5">
+                    <p class="text-uppercase fw-bold small accent-text mb-2">Почему выбирают нас</p>
+                    <h2 class="fw-bold">Обед, который удобно заказать</h2>
+                </div>
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                    <div class="col">
+                        <div class="card benefit-card h-100 border-0 shadow-sm">
+                            <div class="card-body p-4">
+                                <div class="benefit-icon mb-3">⏱</div>
+                                <h3 class="h5 fw-bold">Вовремя</h3>
+                                <p class="text-secondary mb-0">Привозим заказ к выбранному времени, чтобы обеденный перерыв прошёл спокойно.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card benefit-card h-100 border-0 shadow-sm">
+                            <div class="card-body p-4">
+                                <div class="benefit-icon mb-3">🍽</div>
+                                <h3 class="h5 fw-bold">Разнообразное меню</h3>
+                                <p class="text-secondary mb-0">Супы, основные блюда, салаты, напитки и десерты — соберите свой вариант обеда.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card benefit-card h-100 border-0 shadow-sm">
+                            <div class="card-body p-4">
+                                <div class="benefit-icon mb-3">📦</div>
+                                <h3 class="h5 fw-bold">Удобная упаковка</h3>
+                                <p class="text-secondary mb-0">Аккуратно упаковываем блюда в контейнеры, чтобы их было удобно получить и поесть.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Призыв к действию -->
+        <section class="cta-section py-5">
+            <div class="container">
+                <div class="row align-items-center g-3">
+                    <div class="col-12 col-lg-8">
+                        <h2 class="fw-bold mb-2">Соберите обед так, как нравится вам</h2>
+                        <p class="mb-0">Выберите блюда в меню и оформите доставку за несколько простых шагов.</p>
+                    </div>
+                    <div class="col-12 col-lg-4 text-lg-end">
+                        <a href="lunch.html" class="btn btn-light btn-lg">Перейти к меню</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Форма обратной связи и контакты -->
+        <section class="contacts-section py-5" id="contacts">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-12 col-lg-7">
+                        <p class="text-uppercase fw-bold small accent-text mb-2">Свяжитесь с нами</p>
+                        <h2 class="fw-bold mb-4">Остались вопросы?</h2>
+                        <form action="#contacts" method="get">
+                            <div class="row g-3">
+                                <div class="col-12 col-md-6">
+                                    <label for="feedback-name" class="form-label">Ваше имя</label>
+                                    <input type="text" class="form-control" id="feedback-name" name="name" placeholder="Как к вам обращаться">
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <label for="feedback-email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="feedback-email" name="email" placeholder="name@example.com">
+                                </div>
+                                <div class="col-12">
+                                    <label for="feedback-message" class="form-label">Сообщение</label>
+                                    <textarea class="form-control" id="feedback-message" name="message" rows="4" placeholder="Напишите ваш вопрос"></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-tomato">Отправить сообщение</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="col-12 col-lg-5">
+                        <h2 class="fw-bold mb-4">Контакты</h2>
+                        <div class="contact-item mb-3">
+                            <div class="fw-bold">Телефон</div>
+                            <a href="tel:+70000000000">+7-000-000-00-00</a>
+                        </div>
+                        <div class="contact-item mb-3">
+                            <div class="fw-bold">Город доставки</div>
+                            <p class="text-secondary mb-0">Москва</p>
+                        </div>
+                        <div class="contact-item">
+                            <div class="fw-bold">Время работы</div>
+                            <p class="text-secondary mb-0">Ежедневно с 7:00 до 23:00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer py-4">
+        <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+            <span>Food Construct</span>
+            <span>Позвонить нам <a href="tel:+70000000000">+7-000-000-00-00</a></span>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+            crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оформить заказ - Food Construct</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="lunch.css">
+    <link rel="stylesheet" href="order.css">
+</head>
+<body data-page="order">
+
+    <header>
+        <h1>Food Construct</h1>
+
+        <nav>
+            <a href="landing.html">Лендинг</a>
+            <a href="index.html#about">О нас</a>
+            <a href="lunch.html">Собрать ланч</a>
+            <a href="order.html" id="active">Оформить заказ</a>
+            <a href="orders.html">Заказы</a>
+            <a href="#footer">Контакты</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="composition-section">
+            <h2>Состав заказа</h2>
+            <div class="composition-grid" id="composition-list"></div>
+        </section>
+
+        <section class="order-section" id="order">
+            <h2>Оформление заказа</h2>
+
+            <form class="order-form" id="checkout-form">
+                <div class="order-block">
+                    <h3>Ваш заказ</h3>
+
+                    <div class="summary-items" id="order-summary"></div>
+
+                    <div class="summary-total" id="summary-total" hidden>
+                        <h4>Стоимость заказа</h4>
+                        <p id="summary-total-price">0₽</p>
+                    </div>
+
+                    <label for="comment">Комментарии к заказу</label>
+                    <textarea id="comment" name="comment" rows="5"></textarea>
+                </div>
+
+                <div class="order-block">
+                    <h3>Ваши данные</h3>
+
+                    <label for="customer-name">Имя</label>
+                    <input type="text" id="customer-name" name="full_name" required>
+
+                    <label for="customer-email">Email</label>
+                    <input type="email" id="customer-email" name="email" required>
+
+                    <div class="checkbox-row">
+                        <input type="checkbox" id="subscribe" name="subscribe" value="1" checked>
+                        <label for="subscribe">Получать информацию о скидках и акциях</label>
+                    </div>
+
+                    <label for="customer-phone">Номер телефона</label>
+                    <input type="tel" id="customer-phone" name="phone" required>
+
+                    <label for="delivery-address">Адрес доставки</label>
+                    <input type="text" id="delivery-address" name="delivery_address" required>
+
+                    <p class="form-note">Доставка осуществляется только по Москве</p>
+
+                    <p class="delivery-title">Время доставки:</p>
+                    <div class="radio-group">
+                        <div>
+                            <input type="radio" id="asap" name="delivery_type" value="now" required>
+                            <label for="asap">Как можно скорее</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="by-time" name="delivery_type" value="by_time" required>
+                            <label for="by-time">К указанному времени</label>
+                        </div>
+                    </div>
+
+                    <label for="delivery-time">Укажите время доставки</label>
+                    <input type="time" id="delivery-time" name="delivery_time" min="07:00" max="23:00" step="300">
+                    <p class="form-note">Доступное время доставки с 7:00 до 23:00</p>
+
+                    <div class="form-buttons">
+                        <button type="reset">Сбросить</button>
+                        <button type="submit">Отправить</button>
+                    </div>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <p>Позвонить нам <a href="tel:+70000000000">+7-000-000-00-00</a></p>
+    </footer>
+
+    <script src="api-config.js"></script>
+    <script src="dishes.js"></script>
+    <script src="order-storage.js"></script>
+    <script src="check-order.js"></script>
+    <script src="order-page.js"></script>
+    <script src="load-dishes.js"></script>
+    <script>
+        loadDishes();
+    </script>
+
+</body>
+</html>

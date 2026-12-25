@@ -12,20 +12,116 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="lunch.css">
 </head>
-<body>
+<body data-page="lunch">
 
     <header>
         <h1>Food Construct</h1>
 
         <nav>
+            <a href="landing.html">Лендинг</a>
             <a href="index.html#about">О нас</a>
             <a href="lunch.html" id="active">Собрать ланч</a>
-            <a href="#order">Заказы</a>
+            <a href="order.html">Оформить заказ</a>
+            <a href="orders.html">Заказы</a>
             <a href="#footer">Контакты</a>
         </nav>
     </header>
 
+        <section class="order-panel" id="order-panel" hidden>
+            <div class="order-panel-info">
+                <strong>Итого: <span id="panel-total">0₽</span></strong>
+            </div>
+            <a href="order.html" id="order-link" aria-disabled="true" tabindex="-1" class="disabled">Перейти к оформлению</a>
+        </section>
+
     <main>
+        <section class="combo-section">
+            <h2>Доступные для заказа комбо</h2>
+
+            <div class="combos-grid">
+                <div class="combo">
+                    <div class="combo-item">
+                        <img src="images/combos/soup.png" alt="Суп">
+                        <p>Суп</p>
+                    </div>
+                    <div class="combo-item">
+                        <img src="images/combos/main.png" alt="Главное блюдо">
+                        <p>Главное блюдо</p>
+                    </div>
+                    <div class="combo-item">
+                        <img src="images/combos/salad.png" alt="Салат">
+                        <p>Салат</p>
+                    </div>
+                    <div class="combo-item">
+                        <img src="images/combos/drink.png" alt="Напиток">
+                        <p>Напиток</p>
+                    </div>
+                </div>
+
+                <div class="combo">
+                    <div class="combo-item">
+                        <img src="images/combos/soup.png" alt="Суп">
+                        <p>Суп</p>
+                    </div>
+                    <div class="combo-item">
+                        <img src="images/combos/main.png" alt="Главное блюдо">
+                        <p>Главное блюдо</p>
+                    </div>
+                    <div class="combo-item">
+                        <img src="images/combos/drink.png" alt="Напиток">
+                        <p>Напиток</p>
+                    </div>
+                </div>
+
+                <div class="combo">
+                    <div class="combo-item">
+                        <img src="images/combos/soup.png" alt="Суп">
+                        <p>Суп</p>
+                    </div>
+                    <div class="combo-item">
+                        <img src="images/combos/salad.png" alt="Салат">
+                        <p>Салат</p>
+                    </div>
+                    <div class="combo-item">
+                        <img src="images/combos/drink.png" alt="Напиток">
+                        <p>Напиток</p>
+                    </div>
+                </div>
+
+                <div class="combo">
+                    <div class="combo-item">
+                        <img src="images/combos/main.png" alt="Главное блюдо">
+                        <p>Главное блюдо</p>
+                    </div>
+                    <div class="combo-item">
+                        <img src="images/combos/salad.png" alt="Салат">
+                        <p>Салат</p>
+                    </div>
+                    <div class="combo-item">
+                        <img src="images/combos/drink.png" alt="Напиток">
+                        <p>Напиток</p>
+                    </div>
+                </div>
+
+                <div class="combo">
+                    <div class="combo-item">
+                        <img src="images/combos/main.png" alt="Главное блюдо">
+                        <p>Главное блюдо</p>
+                    </div>
+                    <div class="combo-item">
+                        <img src="images/combos/drink.png" alt="Напиток">
+                        <p>Напиток</p>
+                    </div>
+                </div>
+
+                <div class="dessert-info">
+                    <img src="images/combos/dessert.png" alt="Десерт">
+                    <p>Десерт</p>
+                    <p class="dessert-note">(Можно добавить к любому заказу)</p>
+                </div>
+            </div>
+        </section>
+
         <section>
             <h2>Выберите суп</h2>
             <div class="filters">
@@ -74,88 +170,24 @@
             </div>
             <div class="dishes" data-category="dessert"></div>
         </section>
+
     </main>
-
-    <section class="order-section" id="order">
-        <h2>Сделать заказ</h2>
-
-        <form class="order-form" action="https://httpbin.org/post" method="POST">
-            <div class="order-block">
-                <h3>Ваш заказ</h3>
-
-                <div id="order-items" class="order-items">
-                    <p class="empty-order">Ничего не выбрано</p>
-                </div>
-
-                <div class="order-total" id="order-total" hidden>
-                    <h4>Стоимость заказа</h4>
-                    <p id="total-price"></p>
-                </div>
-
-                <input type="hidden" id="selected-soup" name="soup">
-                <input type="hidden" id="selected-main-dish" name="main_dish">
-                <input type="hidden" id="selected-salad" name="salad_starter">
-                <input type="hidden" id="selected-drink" name="drink">
-                <input type="hidden" id="selected-dessert" name="dessert">
-
-                <label for="comment">Комментарии к заказу</label>
-                <textarea id="comment" name="comment" rows="5"></textarea>
-            </div>
-
-            <div class="order-block">
-                <h3>Ваши данные</h3>
-
-                <label for="customer-name">Имя</label>
-                <input type="text" id="customer-name" name="customer_name" required>
-
-                <label for="customer-email">Email</label>
-                <input type="email" id="customer-email" name="customer_email" required>
-
-                <div class="checkbox-row">
-                    <input type="checkbox" id="subscribe" name="subscribe" value="yes" checked>
-                    <label for="subscribe">Получать информацию о скидках и акциях</label>
-                </div>
-
-                <label for="customer-phone">Номер телефона</label>
-                <input type="tel" id="customer-phone" name="customer_phone" required>
-
-                <label for="delivery-address">Адрес доставки</label>
-                <input type="text" id="delivery-address" name="delivery_address" required>
-
-                <p class="form-note">Доставка осуществляется только по Москве</p>
-
-                <p class="delivery-title">Время доставки:</p>
-                <div class="radio-group">
-                    <div>
-                        <input type="radio" id="asap" name="delivery_option" value="as_soon_as_possible" required>
-                        <label for="asap">Как можно скорее</label>
-                    </div>
-                    <div>
-                        <input type="radio" id="by-time" name="delivery_option" value="at_specified_time" required>
-                        <label for="by-time">К указанному времени</label>
-                    </div>
-                </div>
-
-                <label for="delivery-time">Укажите время доставки</label>
-                <input type="time" id="delivery-time" name="delivery_time" min="07:00" max="23:00" step="300">
-                <p class="form-note">Доступное время доставки с 7:00 до 23:00</p>
-
-                <div class="form-buttons">
-                    <button type="reset">Сбросить</button>
-                    <button type="submit">Отправить</button>
-                </div>
-            </div>
-        </form>
-    </section>
 
     <footer id="footer">
         <p>Позвонить нам <a href="tel:+70000000000">+7-000-000-00-00</a></p>
     </footer>
 
+    <script src="api-config.js"></script>
     <script src="dishes.js"></script>
+    <script src="order-storage.js"></script>
     <script src="render-dishes.js"></script>
     <script src="filter-dishes.js"></script>
+    <script src="check-order.js"></script>
     <script src="order.js"></script>
+    <script src="load-dishes.js"></script>
+    <script>
+        loadDishes();
+    </script>
 
 </body>
 </html>
